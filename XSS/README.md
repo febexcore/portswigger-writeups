@@ -10,6 +10,13 @@ I have completed six hands-on Cross-Site Scripting labs, focusing on reflected, 
 Category: Reflected XSS
 Difficulty: Apprentice
 Status: Solved
+vulnerability: The search box puts my input straight into the page without encoding it.
+
+How I found it: I typed a random word in the search box and saw it appear in the page. That told me my input was being reflected.
+
+Exploit: I entered a script tag with an alert inside, and the browser ran it.
+
+Fix: The site should encode user input before showing it on the page.
 
 
 ### 2. Stored XSS into HTML Context with Nothing Encoded
